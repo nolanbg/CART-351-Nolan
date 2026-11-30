@@ -1,3 +1,5 @@
+## Visualisation imges in the labeled folder
+
 ## **Part 1: How each query works**
 
 Every route builds a PyMongo query, which returns a cursor of matching documents. The route returns `{"results": <cursor>, ...}`, exactly as routes `one` and `two` do. Extra keys (`moods`, `events`, `days`, `weather`) are helper arrays that `client.js` uses to assign positions and colours to categories.
