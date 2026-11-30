@@ -1,4 +1,4 @@
-## **Visualisation images are in the labeled folder**
+## Visualisation images are in the labeled folder**
 
 ## **Part 1: How each query works**
 
