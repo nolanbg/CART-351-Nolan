@@ -56,7 +56,32 @@
 <br><br><br>
 <h2>Week 9</h2>
 <br>
-<p>0</p>
+<p>This week, I did the mongodb exercise. The exercise involved sending data to a mongo database with python and then sorting and filtering the data with 4 different queries. The collection dataStuff holds 1000 automatically generated survey entries. Each document has:
+
+Field
+Meaning
+dataId
+Entry number (1–1000)
+day
+Day the event happened
+weather
+Weather when the event happened
+start_mood
+Mood before the event
+after_mood
+Mood after the event
+after_mood_strength
+Strength of the after mood (1–9)
+event_affect_strength
+How strongly the event affected the person (1–9)
+event_name
+The event the participant did
+
+
+Two helper arrays in server.py define the mood categories used by the queries. Because of how the template generates the data (random index ranges), some values never appear, for example Sunday, fog and hurt. Every route builds a PyMongo query, which returns a cursor of matching documents. The route returns {"results": <cursor>, ...}, exactly as routes one and two do. Extra keys (moods, events, days, weather) are helper arrays that client.js uses to assign positions and colours to categories. Tools find() and sort() are used to organize the data for each query. 
+
+The second part of the assignment involved creating data visualizations for each query. One example of a visualization format I did was a sunburst pattern with slices corresponding to different event_name values and distance from the center corresponding to event_affect_strength to quickly organize the data visually in a way relevant to the query. I used Claude to help me specifically with the visualizations. 
+</p>
 <br><br><br>
 <h2>Week 10</h2>
 <br>
