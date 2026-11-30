@@ -1,5 +1,3 @@
-## Visualisation images are in the labeled folder**
-
 ## **Part 1: How each query works**
 
 Every route builds a PyMongo query, which returns a cursor of matching documents. The route returns `{"results": <cursor>, ...}`, exactly as routes `one` and `two` do. Extra keys (`moods`, `events`, `days`, `weather`) are helper arrays that `client.js` uses to assign positions and colours to categories.
@@ -36,7 +34,8 @@ Every route builds a PyMongo query, which returns a cursor of matching documents
 The same filters and sorts were checked in the MongoDB Atlas filter bar (filter in the filter box, sort under Options) and in the `/debugView` page, and the results matched.
 
 ---
-
+### Visualisation images are in the labeled folder 
+---
 ## **Part 2: The intentions behind each visualization**
 
 Each visualization uses the template's `myDataPoint` class, so every database entry is one `<div>` on the page. There are no images, video or sound. Each one is meant to look and behave differently from the template's examples (a spiral, a grouped grid and a plain grid), and each has animation and interaction.
