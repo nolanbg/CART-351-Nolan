@@ -56,7 +56,7 @@
 <br><br><br>
 <h2>Week 9</h2>
 <br>
-<p><p>This week, I did the MongoDB exercise. The exercise involved sending data to a Mongo database with Python and then sorting and filtering the data with 4 different queries. The collection <code>dataStuff</code> holds 1000 automatically generated survey entries. Each document has:</p>
+<p>This week, I did the MongoDB exercise. The exercise involved sending data to a Mongo database with Python and then sorting and filtering the data with 4 different queries. The collection <code>dataStuff</code> holds 1000 automatically generated survey entries. Each document has:</p>
 
 <table>
   <thead>
@@ -79,7 +79,7 @@
 
 <p>Two helper arrays in <code>server.py</code> define the mood categories used by the queries. Because of how the template generates the data (random index ranges), some values never appear, for example Sunday, <code>fog</code> and <code>hurt</code>. Every route builds a PyMongo query, which returns a cursor of matching documents. The route returns <code>{"results": &lt;cursor&gt;, ...}</code>, exactly as routes <code>one</code> and <code>two</code> do. Extra keys (<code>moods</code>, <code>events</code>, <code>days</code>, <code>weather</code>) are helper arrays that <code>client.js</code> uses to assign positions and colours to categories. The tools <code>find()</code> and <code>sort()</code> are used to organize the data for each query.</p>
 
-<p>The second part of the assignment involved creating data visualizations for each query. One example of a visualization format I did was a sunburst pattern with slices corresponding to different <code>event_name</code> values and distance from the center corresponding to <code>event_affect_strength</code> to quickly organize the data visually in a way relevant to the query. I used Claude to help me specifically with the visualizations.</p></p>
+<p>The second part of the assignment involved creating data visualizations for each query. One example of a visualization format I did was a sunburst pattern with slices corresponding to different <code>event_name</code> values and distance from the center corresponding to <code>event_affect_strength</code> to quickly organize the data visually in a way relevant to the query. I used Claude to help me specifically with the visualizations.</p>
 <br><br><br>
 <h2>Week 10</h2>
 <br>
