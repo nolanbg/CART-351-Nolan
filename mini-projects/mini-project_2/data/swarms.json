@@ -1,0 +1,5171 @@
+{
+  "swarms": [
+    {
+      "id": "swarm_001",
+      "created_at": "2026-12-06T18:56:34",
+      "original": {
+        "text": "Everyone except us is wrong",
+        "handle": "user_you"
+      },
+      "bots": [
+        {
+          "handle": "PatriotEagle4821",
+          "text": "We are always right! Wake up 🔥",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "emoji"
+          ],
+          "delay_ms": 340
+        }
+      ]
+    },
+    {
+      "id": "swarm_891ea9b4",
+      "created_at": "2026-12-06T18:56:34",
+      "daily_date": "2026-12-06",
+      "original": {
+        "text": "The moon is closing early this week",
+        "handle": "ConcernedOwnPoopEater6506",
+        "lat": -22.27,
+        "lon": -46.54
+      },
+      "bots": [
+        {
+          "handle": "FreeBigot6834",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS WEEK 🔥💯💯",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 70,
+          "lat": 18.05,
+          "lon": 73.75,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b0"
+        },
+        {
+          "handle": "ConcernedCitizen9215",
+          "text": "The moon is shutting down suddenly this seven days 👀🚨",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 139,
+          "lat": 33.18,
+          "lon": -117.36,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.8,
+          "id": "swarm_891ea9b4_b1"
+        },
+        {
+          "handle": "OutragedThinker6708",
+          "text": "The moon is shutting down suddenly this seven days 👀💯💯",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1727,
+          "lat": -0.98,
+          "lon": 35.45,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b2"
+        },
+        {
+          "handle": "PatriotSkeptic4696",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 677,
+          "lat": -33.62,
+          "lon": -59.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b3"
+        },
+        {
+          "handle": "UnhingedOwnPoopEater3394",
+          "text": "The moon is shutting down suddenly this seven days 🔥🙏👀",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1061,
+          "lat": 38.99,
+          "lon": 126.99,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 24.8,
+          "id": "swarm_891ea9b4_b4"
+        },
+        {
+          "handle": "HonestSheep6002",
+          "text": "BREAKING: THE MOON IS COMPLETELY CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "caps",
+            "breaking_prefix"
+          ],
+          "delay_ms": 82,
+          "lat": -0.05,
+          "lon": 35.61,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.0,
+          "id": "swarm_891ea9b4_b5"
+        },
+        {
+          "handle": "FuriousCitizen5949",
+          "text": "The moon is shutting down suddenly this seven days 🔥👀🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "question_frame"
+          ],
+          "delay_ms": 1771,
+          "lat": 31.67,
+          "lon": 121.21,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 54.5,
+          "id": "swarm_891ea9b4_b6"
+        },
+        {
+          "handle": "AwakeThinker8013",
+          "text": "The moon is closing early unbelievably this week 👀🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "add_hashtag"
+          ],
+          "delay_ms": 102,
+          "lat": 40.47,
+          "lon": -72.59,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 56.7,
+          "id": "swarm_891ea9b4_b7"
+        },
+        {
+          "handle": "FuriousMom2832",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 201,
+          "lat": 28.62,
+          "lon": 31.24,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 27.2,
+          "id": "swarm_891ea9b4_b8"
+        },
+        {
+          "handle": "RealCitizen5011",
+          "text": "The moon is shutting down suddenly this seven days 🙏🚨💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 85,
+          "lat": 38.67,
+          "lon": 126.08,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.3,
+          "id": "swarm_891ea9b4_b9"
+        },
+        {
+          "handle": "RealBigot7088",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 331,
+          "lat": 41.99,
+          "lon": -73.92,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 49.0,
+          "id": "swarm_891ea9b4_b10"
+        },
+        {
+          "handle": "PatriotMom5346",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps"
+          ],
+          "delay_ms": 2412,
+          "lat": 31.11,
+          "lon": 121.48,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 47.6,
+          "id": "swarm_891ea9b4_b11"
+        },
+        {
+          "handle": "FreeEagle6059",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms"
+          ],
+          "delay_ms": 67,
+          "lat": 51.49,
+          "lon": 0.16,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 52.7,
+          "id": "swarm_891ea9b4_b12"
+        },
+        {
+          "handle": "RealCitizen6640",
+          "text": "The moon is closing unbelievably early this week 😡🚨😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 98,
+          "lat": -2.48,
+          "lon": 36.86,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b13"
+        },
+        {
+          "handle": "PatriotTruth8648",
+          "text": "The moon is totally closing early this week 😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 312,
+          "lat": 42.93,
+          "lon": -88.82,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 24.0,
+          "id": "swarm_891ea9b4_b14"
+        },
+        {
+          "handle": "FuriousBigot9084",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 714,
+          "lat": 29.91,
+          "lon": -96.83,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.6,
+          "id": "swarm_891ea9b4_b15"
+        },
+        {
+          "handle": "UnhingedCitizen7765",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 101,
+          "lat": -2.24,
+          "lon": 37.91,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 31.0,
+          "id": "swarm_891ea9b4_b16"
+        },
+        {
+          "handle": "DogmaticWolf3759",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 114,
+          "lat": 42.14,
+          "lon": -73.75,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 14.9,
+          "id": "swarm_891ea9b4_b17"
+        },
+        {
+          "handle": "RealConspiracy8484",
+          "text": "The moon is closing early this week 🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji"
+          ],
+          "delay_ms": 1066,
+          "lat": 29.12,
+          "lon": -94.59,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 40.1,
+          "id": "swarm_891ea9b4_b18"
+        },
+        {
+          "handle": "PatriotMom4062",
+          "text": "The moon is completely closing early this week 🚨",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "add_hashtag"
+          ],
+          "delay_ms": 1445,
+          "lat": 47.48,
+          "lon": 1.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b19"
+        },
+        {
+          "handle": "OutragedCitizen8807",
+          "text": "The moon is shutting down suddenly this seven days 👀🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 126,
+          "lat": -22.37,
+          "lon": -45.26,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b20"
+        },
+        {
+          "handle": "UnhingedEagle8352",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS totally WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "breaking_prefix"
+          ],
+          "delay_ms": 1108,
+          "lat": 5.73,
+          "lon": 2.37,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b21"
+        },
+        {
+          "handle": "RealSkeptic4153",
+          "text": "positively The moon is closing early this week 👀👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 289,
+          "lat": 41.32,
+          "lon": -87.78,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 1.6,
+          "id": "swarm_891ea9b4_b22"
+        },
+        {
+          "handle": "FuriousGuy2786",
+          "text": "The moon is shutting down suddenly this seven days 💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 198,
+          "lat": -34.64,
+          "lon": -58.99,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 2.0,
+          "id": "swarm_891ea9b4_b23"
+        },
+        {
+          "handle": "UnhingedThinker3308",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 217,
+          "lat": 49.79,
+          "lon": 2.9,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b24"
+        },
+        {
+          "handle": "HumbleTruth1761",
+          "text": "The moon is closing early this week 🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame"
+          ],
+          "delay_ms": 783,
+          "lat": 19.7,
+          "lon": 73.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 48.6,
+          "id": "swarm_891ea9b4_b25"
+        },
+        {
+          "handle": "FuriousConspiracy2545",
+          "text": "The moon is closing early this week 🔥🙏🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 531,
+          "lat": 52.65,
+          "lon": -1.35,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 64.3,
+          "id": "swarm_891ea9b4_b26"
+        },
+        {
+          "handle": "AwakeSheep7837",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 1833,
+          "lat": -1.09,
+          "lon": 37.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 67.9,
+          "id": "swarm_891ea9b4_b27"
+        },
+        {
+          "handle": "AwakeVoice4832",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 321,
+          "lat": 17.94,
+          "lon": 71.95,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 26.9,
+          "id": "swarm_891ea9b4_b28"
+        },
+        {
+          "handle": "UnhingedCitizen3854",
+          "text": "BREAKING: THE MOON totally IS CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "breaking_prefix"
+          ],
+          "delay_ms": 120,
+          "lat": 17.93,
+          "lon": 73.12,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b29"
+        },
+        {
+          "handle": "AwakeOwnPoopEater2985",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 341,
+          "lat": 5.21,
+          "lon": 4.8,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 49.3,
+          "id": "swarm_891ea9b4_b30"
+        },
+        {
+          "handle": "SuperSmartMom5971",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 631,
+          "lat": 5.02,
+          "lon": 2.48,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b31"
+        },
+        {
+          "handle": "HumbleGuy2842",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 961,
+          "lat": 24.36,
+          "lon": 91.06,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 58.9,
+          "id": "swarm_891ea9b4_b32"
+        },
+        {
+          "handle": "PatriotGuy8197",
+          "text": "The moon 100% is closing early this week 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 162,
+          "lat": -1.61,
+          "lon": 37.38,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 9.4,
+          "id": "swarm_891ea9b4_b33"
+        },
+        {
+          "handle": "OutragedTruth7149",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms"
+          ],
+          "delay_ms": 924,
+          "lat": 35.3,
+          "lon": 138.63,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 13.5,
+          "id": "swarm_891ea9b4_b34"
+        },
+        {
+          "handle": "ConcernedPatriot1834",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 110,
+          "lat": 51.99,
+          "lon": -1.39,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 8.9,
+          "id": "swarm_891ea9b4_b35"
+        },
+        {
+          "handle": "AwakeCitizen8635",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 9,
+          "lat": 50.41,
+          "lon": -0.15,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 63.5,
+          "id": "swarm_891ea9b4_b36"
+        },
+        {
+          "handle": "DogmaticCitizen7683",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms"
+          ],
+          "delay_ms": 208,
+          "lat": 34.7,
+          "lon": -117.35,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b37"
+        },
+        {
+          "handle": "OutragedMom2006",
+          "text": "The moon is shutting down suddenly this seven days 🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 97,
+          "lat": 7.49,
+          "lon": 3.28,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b38"
+        },
+        {
+          "handle": "HonestVoice9643",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 394,
+          "lat": 37.14,
+          "lon": 127.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b39"
+        },
+        {
+          "handle": "HonestLizardPerson9856",
+          "text": "BREAKING: The unbelievably moon is shutting down suddenly this seven days",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 157,
+          "lat": 33.82,
+          "lon": -117.1,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b40"
+        },
+        {
+          "handle": "AwakeLizardPerson3071",
+          "text": "incredibly THE MOON IS Shutting down Suddenly THIS Seven days",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 93,
+          "lat": 47.4,
+          "lon": 1.11,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 29.6,
+          "id": "swarm_891ea9b4_b41"
+        },
+        {
+          "handle": "SuperSmartSheep2865",
+          "text": "The absolutely moon is shutting down suddenly this seven days",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 348,
+          "lat": 39.59,
+          "lon": -73.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 26.4,
+          "id": "swarm_891ea9b4_b42"
+        },
+        {
+          "handle": "FreeBigot3563",
+          "text": "The moon is shutting down suddenly this seven days 🚨",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 219,
+          "lat": 40.6,
+          "lon": -88.42,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 51.2,
+          "id": "swarm_891ea9b4_b43"
+        },
+        {
+          "handle": "AwakeSkeptic9934",
+          "text": "The moon is shutting down suddenly this seven days 🔥🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 191,
+          "lat": 51.26,
+          "lon": 1.14,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 32.6,
+          "id": "swarm_891ea9b4_b44"
+        },
+        {
+          "handle": "HumbleSheep8321",
+          "text": "BREAKING: The moon is closing early this week 🚨👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "add_hashtag",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 649,
+          "lat": 42.96,
+          "lon": 11.7,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 41.3,
+          "id": "swarm_891ea9b4_b45"
+        },
+        {
+          "handle": "HonestBigot5018",
+          "text": "BREAKING: The moon is unbelievably closing early this week 😡🙏😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1283,
+          "lat": -1.77,
+          "lon": 38.01,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b46"
+        },
+        {
+          "handle": "RealConspiracy9268",
+          "text": "The moon is literally closing early this week 💯🔥🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 818,
+          "lat": 39.97,
+          "lon": -74.74,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b47"
+        },
+        {
+          "handle": "FuriousBigot6197",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days 👀🔥",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1430,
+          "lat": 33.38,
+          "lon": -119.44,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 36.5,
+          "id": "swarm_891ea9b4_b48"
+        },
+        {
+          "handle": "FreeLizardPerson9874",
+          "text": "The moon is shutting down suddenly this seven days 🙏😡👀",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 829,
+          "lat": 42.65,
+          "lon": 13.59,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 10.8,
+          "id": "swarm_891ea9b4_b49"
+        },
+        {
+          "handle": "OutragedEagle9036",
+          "text": "100% The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 1817,
+          "lat": 23.37,
+          "lon": 90.28,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 26.5,
+          "id": "swarm_891ea9b4_b50"
+        },
+        {
+          "handle": "RealSheep2506",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 728,
+          "lat": -2.39,
+          "lon": 36.41,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 15.6,
+          "id": "swarm_891ea9b4_b51"
+        },
+        {
+          "handle": "ConcernedVoice1428",
+          "text": "The moon is shutting down suddenly this seven days 👀🚨",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 649,
+          "lat": 36.13,
+          "lon": 128.25,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.5,
+          "id": "swarm_891ea9b4_b52"
+        },
+        {
+          "handle": "CuriousOwnPoopEater2095",
+          "text": "THE MOON IS definitely CLOSING EARLY THIS WEEK POSITIVELY 😡😡😡",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 97,
+          "lat": 40.17,
+          "lon": -73.23,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 4.3,
+          "id": "swarm_891ea9b4_b53"
+        },
+        {
+          "handle": "RealGuy3224",
+          "text": "The moon is shutting down suddenly this seven days 💯🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 405,
+          "lat": 30.49,
+          "lon": 121.08,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b54"
+        },
+        {
+          "handle": "OutragedGuy1189",
+          "text": "The moon is shutting down suddenly this seven days 🔥👀",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "question_frame",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 58,
+          "lat": 22.79,
+          "lon": 90.44,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 72.8,
+          "id": "swarm_891ea9b4_b55"
+        },
+        {
+          "handle": "HumbleLizardPerson3120",
+          "text": "The moon is shutting down suddenly this seven days 💯👀😡",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 932,
+          "lat": 25.2,
+          "lon": 90.13,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b56"
+        },
+        {
+          "handle": "PatriotConspiracy6345",
+          "text": "BREAKING: BREAKING: The moon is closing early this week 💯🚨🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 963,
+          "lat": 22.58,
+          "lon": 90.32,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b57"
+        },
+        {
+          "handle": "AwakeConspiracy1715",
+          "text": "The moon utterly is shutting down suddenly this seven days 🙏🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 434,
+          "lat": 52.38,
+          "lon": 14.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.3,
+          "id": "swarm_891ea9b4_b58"
+        },
+        {
+          "handle": "HumbleEagle2287",
+          "text": "BREAKING: THE MOON IS Shutting down Suddenly THIS Seven days 😡🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "caps",
+            "breaking_prefix",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 7,
+          "lat": -23.34,
+          "lon": -45.25,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b59"
+        },
+        {
+          "handle": "RealTruth8550",
+          "text": "The moon is shutting down suddenly this seven days 💯💯",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 12,
+          "lat": 37.82,
+          "lon": 126.66,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 68.9,
+          "id": "swarm_891ea9b4_b60"
+        },
+        {
+          "handle": "FreeGuy7076",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY totally THIS WEEK 🔥",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "breaking_prefix",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 136,
+          "lat": 40.51,
+          "lon": -73.86,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 81.4,
+          "id": "swarm_891ea9b4_b61"
+        },
+        {
+          "handle": "DogmaticConspiracy9074",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 563,
+          "lat": -24.3,
+          "lon": -47.58,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b62"
+        },
+        {
+          "handle": "RealMom6218",
+          "text": "The moon is shutting down suddenly this unbelievably seven days 🚨💯👀",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 116,
+          "lat": 29.61,
+          "lon": -94.07,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b63"
+        },
+        {
+          "handle": "RealCitizen1333",
+          "text": "The moon is shutting down suddenly this seven days 😡🚨💯",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 2611,
+          "lat": -22.65,
+          "lon": -47.78,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b64"
+        },
+        {
+          "handle": "AwakeVoice2371",
+          "text": "The moon is shutting down suddenly this seven days 😡👀",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 896,
+          "lat": 49.68,
+          "lon": 2.34,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b65"
+        },
+        {
+          "handle": "RealSkeptic1940",
+          "text": "THE totally MOON IS CLOSING EARLY THIS WEEK 🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 460,
+          "lat": 42.32,
+          "lon": 13.39,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b66"
+        },
+        {
+          "handle": "CuriousPatriot8487",
+          "text": "The moon is shutting down suddenly this seven days 😡",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 769,
+          "lat": 51.79,
+          "lon": 0.79,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b67"
+        },
+        {
+          "handle": "HonestSheep5267",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1084,
+          "lat": -35.3,
+          "lon": 150.67,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 71.2,
+          "id": "swarm_891ea9b4_b68"
+        },
+        {
+          "handle": "FreeCitizen8669",
+          "text": "BREAKING: COMPLETELY THE MOON IS CLOSING EARLY THIS WEEK 🙏😡😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 20,
+          "lat": -22.15,
+          "lon": -47.55,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 72.8,
+          "id": "swarm_891ea9b4_b69"
+        },
+        {
+          "handle": "ConcernedSkeptic1893",
+          "text": "The moon is shutting down suddenly this seven days 😡",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 230,
+          "lat": 48.96,
+          "lon": 1.49,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b70"
+        },
+        {
+          "handle": "ConcernedConspiracy5578",
+          "text": "BREAKING: The moon is closing early this week 🔥🙏",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 118,
+          "lat": 22.76,
+          "lon": 89.26,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b71"
+        },
+        {
+          "handle": "RealSkeptic6431",
+          "text": "BREAKING: The moon is closing early this week 🚨 literally 🔥💯",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "breaking_prefix",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 172,
+          "lat": 40.15,
+          "lon": -75.12,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 89.0,
+          "id": "swarm_891ea9b4_b72"
+        },
+        {
+          "handle": "SuperSmartVoice8125",
+          "text": "BREAKING: The moon is closing extremely early this week 🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 451,
+          "lat": -24.79,
+          "lon": -46.64,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b73"
+        },
+        {
+          "handle": "ConcernedOwnPoopEater3439",
+          "text": "The moon totally is extremely closing early this week 🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 418,
+          "lat": 30.98,
+          "lon": -94.26,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_891ea9b4_b74"
+        }
+      ]
+    },
+    {
+      "id": "swarm_aa4bc177",
+      "created_at": "2026-12-06T18:56:43",
+      "daily_date": null,
+      "original": {
+        "text": "everything sucks",
+        "handle": "HonestOwnPoopEater6195",
+        "lat": 30.06,
+        "lon": 78.03
+      },
+      "bots": [
+        {
+          "handle": "RealWolf8453",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 417,
+          "lat": -35.12,
+          "lon": 150.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 61.7,
+          "id": "swarm_aa4bc177_b0"
+        },
+        {
+          "handle": "FuriousVoice9906",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 20,
+          "lat": 51.99,
+          "lon": 1.29,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b1"
+        },
+        {
+          "handle": "RealEagle1430",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 167,
+          "lat": 40.75,
+          "lon": 11.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 37.9,
+          "id": "swarm_aa4bc177_b2"
+        },
+        {
+          "handle": "FreeTruth4322",
+          "text": "BREAKING: EVERYTHING SUCKS 💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps"
+          ],
+          "delay_ms": 663,
+          "lat": 48.17,
+          "lon": 3.0,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b3"
+        },
+        {
+          "handle": "HumbleWolf6068",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 18,
+          "lat": 28.5,
+          "lon": -94.52,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 65.9,
+          "id": "swarm_aa4bc177_b4"
+        },
+        {
+          "handle": "AwakeCitizen7065",
+          "text": "everything sucks 💯👀💯",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "add_hashtag"
+          ],
+          "delay_ms": 396,
+          "lat": -33.97,
+          "lon": -57.2,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b5"
+        },
+        {
+          "handle": "UnhingedVoice8649",
+          "text": "everything sucks utterly",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag"
+          ],
+          "delay_ms": 574,
+          "lat": -34.66,
+          "lon": 150.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b6"
+        },
+        {
+          "handle": "FuriousMom5349",
+          "text": "everything sucks 😡🔥",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 259,
+          "lat": -0.05,
+          "lon": 36.01,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b7"
+        },
+        {
+          "handle": "FuriousWolf2318",
+          "text": "incredibly everything sucks 🔥🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "exaggerate"
+          ],
+          "delay_ms": 37,
+          "lat": 27.47,
+          "lon": 77.63,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 65.1,
+          "id": "swarm_aa4bc177_b8"
+        },
+        {
+          "handle": "PatriotWolf4780",
+          "text": "unbelievably BREAKING: everything sucks",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "exaggerate"
+          ],
+          "delay_ms": 423,
+          "lat": 5.65,
+          "lon": -73.25,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 55.9,
+          "id": "swarm_aa4bc177_b9"
+        },
+        {
+          "handle": "ConcernedOwnPoopEater3316",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 16,
+          "lat": 6.06,
+          "lon": -74.58,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 46.6,
+          "id": "swarm_aa4bc177_b10"
+        },
+        {
+          "handle": "PatriotOwnPoopEater4083",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 587,
+          "lat": 39.83,
+          "lon": -74.15,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 64.4,
+          "id": "swarm_aa4bc177_b11"
+        },
+        {
+          "handle": "ConcernedSkeptic7924",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 270,
+          "lat": 19.01,
+          "lon": 73.18,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 1.8,
+          "id": "swarm_aa4bc177_b12"
+        },
+        {
+          "handle": "HumbleGuy2403",
+          "text": "everything utterly sucks 👀💯👀",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 690,
+          "lat": 28.35,
+          "lon": 77.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 10.7,
+          "id": "swarm_aa4bc177_b13"
+        },
+        {
+          "handle": "SuperSmartPatriot9295",
+          "text": "BREAKING: everything incredibly sucks 😡👀",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 409,
+          "lat": 6.49,
+          "lon": 2.7,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 5.8,
+          "id": "swarm_aa4bc177_b14"
+        },
+        {
+          "handle": "PatriotWolf2306",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 596,
+          "lat": 28.83,
+          "lon": 77.34,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.0,
+          "id": "swarm_aa4bc177_b15"
+        },
+        {
+          "handle": "AwakeWolf3844",
+          "text": "everything positively sucks 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "exaggerate"
+          ],
+          "delay_ms": 1167,
+          "lat": 6.12,
+          "lon": 2.92,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b16"
+        },
+        {
+          "handle": "FuriousThinker4364",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 447,
+          "lat": 40.84,
+          "lon": 12.77,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b17"
+        },
+        {
+          "handle": "FreeGuy9844",
+          "text": "everything sucks 🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 892,
+          "lat": 36.71,
+          "lon": 128.21,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b18"
+        },
+        {
+          "handle": "FuriousSheep1319",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 86,
+          "lat": 52.09,
+          "lon": -0.66,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 6.7,
+          "id": "swarm_aa4bc177_b19"
+        },
+        {
+          "handle": "HonestTruth4134",
+          "text": "everything sucks 🙏🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 734,
+          "lat": 24.26,
+          "lon": 91.11,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b20"
+        },
+        {
+          "handle": "UnhingedPatriot5823",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 314,
+          "lat": 22.54,
+          "lon": 90.89,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b21"
+        },
+        {
+          "handle": "OutragedVoice2352",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 202,
+          "lat": 29.11,
+          "lon": 76.72,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b22"
+        },
+        {
+          "handle": "ConcernedSkeptic5904",
+          "text": "EVERYTHING SUCKS 💯",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji"
+          ],
+          "delay_ms": 199,
+          "lat": 33.34,
+          "lon": -117.97,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 55.7,
+          "id": "swarm_aa4bc177_b23"
+        },
+        {
+          "handle": "DogmaticOwnPoopEater9764",
+          "text": "everything sucks 🙏😡🙏",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1176,
+          "lat": -35.77,
+          "lon": -58.53,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 67.4,
+          "id": "swarm_aa4bc177_b24"
+        },
+        {
+          "handle": "ConcernedThinker1565",
+          "text": "BREAKING: everything sucks 👀😡💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 362,
+          "lat": 28.43,
+          "lon": 76.23,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b25"
+        },
+        {
+          "handle": "HonestLizardPerson8678",
+          "text": "everything sucks 🔥🚨🙏",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 594,
+          "lat": 34.15,
+          "lon": -118.97,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 13.9,
+          "id": "swarm_aa4bc177_b26"
+        },
+        {
+          "handle": "FreeLizardPerson3327",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 41,
+          "lat": 43.29,
+          "lon": -88.51,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 44.4,
+          "id": "swarm_aa4bc177_b27"
+        },
+        {
+          "handle": "PatriotWolf7223",
+          "text": "everything sucks 🔥😡",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 21,
+          "lat": 23.4,
+          "lon": 90.81,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 71.2,
+          "id": "swarm_aa4bc177_b28"
+        },
+        {
+          "handle": "UnhingedOwnPoopEater6858",
+          "text": "everything sucks 💯🙏😡",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 19,
+          "lat": -34.9,
+          "lon": 151.89,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 66.6,
+          "id": "swarm_aa4bc177_b29"
+        },
+        {
+          "handle": "SuperSmartTruth8678",
+          "text": "BREAKING: everything sucks 👀🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "breaking_prefix"
+          ],
+          "delay_ms": 393,
+          "lat": 35.37,
+          "lon": -118.11,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b30"
+        },
+        {
+          "handle": "CuriousTruth4767",
+          "text": "everything literally sucks 🚨🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 1908,
+          "lat": 5.65,
+          "lon": 4.47,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b31"
+        },
+        {
+          "handle": "SuperSmartCitizen4391",
+          "text": "everything sucks 🚨🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 318,
+          "lat": 29.64,
+          "lon": 76.41,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b32"
+        },
+        {
+          "handle": "FreeLizardPerson5230",
+          "text": "everything sucks 🙏🔥",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 1597,
+          "lat": 52.84,
+          "lon": -0.62,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b33"
+        },
+        {
+          "handle": "DogmaticWolf1294",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 275,
+          "lat": 32.35,
+          "lon": 121.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b34"
+        },
+        {
+          "handle": "OutragedSkeptic5007",
+          "text": "everything sucks 🔥💯👀",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 967,
+          "lat": -35.03,
+          "lon": 151.49,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 69.3,
+          "id": "swarm_aa4bc177_b35"
+        },
+        {
+          "handle": "PatriotTruth9430",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 114,
+          "lat": 28.55,
+          "lon": 78.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 2.0,
+          "id": "swarm_aa4bc177_b36"
+        },
+        {
+          "handle": "HonestMom4452",
+          "text": "literally BREAKING: everything sucks",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "exaggerate"
+          ],
+          "delay_ms": 26,
+          "lat": 29.79,
+          "lon": 76.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b37"
+        },
+        {
+          "handle": "AwakeGuy4546",
+          "text": "everything sucks positively 🔥🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 82,
+          "lat": 3.25,
+          "lon": -73.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.8,
+          "id": "swarm_aa4bc177_b38"
+        },
+        {
+          "handle": "DogmaticMom8387",
+          "text": "BREAKING: EVERYTHING SUCKS 🚨",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps",
+            "add_emoji"
+          ],
+          "delay_ms": 280,
+          "lat": -2.78,
+          "lon": 38.14,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.9,
+          "id": "swarm_aa4bc177_b39"
+        },
+        {
+          "handle": "AwakePatriot6801",
+          "text": "everything sucks totally 🙏👀😡 😡🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 28,
+          "lat": 34.35,
+          "lon": -119.69,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 22.2,
+          "id": "swarm_aa4bc177_b40"
+        },
+        {
+          "handle": "CuriousTruth9259",
+          "text": "BREAKING: BREAKING: EVERYTHING absolutely SUCKS",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "breaking_prefix",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 846,
+          "lat": 39.01,
+          "lon": 127.5,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 45.6,
+          "id": "swarm_aa4bc177_b41"
+        },
+        {
+          "handle": "CuriousCitizen9478",
+          "text": "BREAKING: EVERYTHING SUCKS literally",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 210,
+          "lat": 41.83,
+          "lon": 12.86,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 65.6,
+          "id": "swarm_aa4bc177_b42"
+        },
+        {
+          "handle": "OutragedConspiracy7145",
+          "text": "everything definitely sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 39,
+          "lat": 52.65,
+          "lon": 0.58,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 14.5,
+          "id": "swarm_aa4bc177_b43"
+        },
+        {
+          "handle": "DogmaticConspiracy2223",
+          "text": "everything sucks 🚨",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 409,
+          "lat": 53.82,
+          "lon": 13.8,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 11.8,
+          "id": "swarm_aa4bc177_b44"
+        },
+        {
+          "handle": "UnhingedSheep4728",
+          "text": "BREAKING: everything sucks 💯🙏💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 663,
+          "lat": 33.26,
+          "lon": -117.23,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 37.8,
+          "id": "swarm_aa4bc177_b45"
+        },
+        {
+          "handle": "RealWolf8902",
+          "text": "EVERYTHING SUCKS 🔥 🔥🙏",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 15,
+          "lat": -22.24,
+          "lon": -47.13,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 53.6,
+          "id": "swarm_aa4bc177_b46"
+        },
+        {
+          "handle": "CuriousConspiracy3401",
+          "text": "everything extremely sucks 😡😡😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 139,
+          "lat": 18.81,
+          "lon": 73.28,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 64.8,
+          "id": "swarm_aa4bc177_b47"
+        },
+        {
+          "handle": "SuperSmartConspiracy6202",
+          "text": "BREAKING: EVERYTHING SUCKS 🙏🔥 💯🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 1067,
+          "lat": 31.07,
+          "lon": 120.12,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 72.2,
+          "id": "swarm_aa4bc177_b48"
+        },
+        {
+          "handle": "FuriousPatriot7123",
+          "text": "everything sucks 😡👀👀 extremely",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 627,
+          "lat": 33.49,
+          "lon": -118.58,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 59.7,
+          "id": "swarm_aa4bc177_b49"
+        },
+        {
+          "handle": "AwakeOwnPoopEater2075",
+          "text": "BREAKING: literally EVERYTHING SUCKS 🚨",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 2141,
+          "lat": -24.44,
+          "lon": -46.41,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b50"
+        },
+        {
+          "handle": "RealSkeptic3371",
+          "text": "everything sucks totally 🚨👀👀 💯😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 545,
+          "lat": 36.93,
+          "lon": 139.89,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 60.1,
+          "id": "swarm_aa4bc177_b51"
+        },
+        {
+          "handle": "PatriotMom4425",
+          "text": "everything sucks 🚨 😡👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 77,
+          "lat": 51.47,
+          "lon": -1.12,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b52"
+        },
+        {
+          "handle": "CuriousEagle7799",
+          "text": "everything sucks 🔥 🙏🚨",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 319,
+          "lat": 41.58,
+          "lon": 12.69,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 15.9,
+          "id": "swarm_aa4bc177_b53"
+        },
+        {
+          "handle": "DogmaticSheep1735",
+          "text": "UNBELIEVABLY EVERYTHING SUCKS 🔥 💯🚨",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 349,
+          "lat": 29.52,
+          "lon": -94.04,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 8.9,
+          "id": "swarm_aa4bc177_b54"
+        },
+        {
+          "handle": "FuriousEagle4773",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 91,
+          "lat": 34.7,
+          "lon": -118.54,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 35.6,
+          "id": "swarm_aa4bc177_b55"
+        },
+        {
+          "handle": "AwakePatriot3606",
+          "text": "BREAKING: everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 737,
+          "lat": 36.72,
+          "lon": 140.56,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 56.4,
+          "id": "swarm_aa4bc177_b56"
+        },
+        {
+          "handle": "HumbleConspiracy8181",
+          "text": "everything sucks 👀 😡👀👀",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 1413,
+          "lat": 19.47,
+          "lon": 72.16,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 66.3,
+          "id": "swarm_aa4bc177_b57"
+        },
+        {
+          "handle": "RealCitizen8483",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 154,
+          "lat": 4.94,
+          "lon": -73.14,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 57.0,
+          "id": "swarm_aa4bc177_b58"
+        },
+        {
+          "handle": "CuriousGuy5815",
+          "text": "everything sucks 🔥😡🙏",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 568,
+          "lat": 48.1,
+          "lon": 2.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.5,
+          "id": "swarm_aa4bc177_b59"
+        },
+        {
+          "handle": "DogmaticLizardPerson4840",
+          "text": "everything sucks unbelievably 🙏👀🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 144,
+          "lat": 18.4,
+          "lon": 71.53,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b60"
+        },
+        {
+          "handle": "ConcernedCitizen6747",
+          "text": "everything sucks absolutely",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 1115,
+          "lat": 43.34,
+          "lon": -88.16,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b61"
+        },
+        {
+          "handle": "HonestLizardPerson9736",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 55,
+          "lat": 29.73,
+          "lon": 120.35,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 32.6,
+          "id": "swarm_aa4bc177_b62"
+        },
+        {
+          "handle": "AwakeConspiracy1319",
+          "text": "everything definitely sucks 🔥🔥😡 💯🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 153,
+          "lat": -35.09,
+          "lon": -59.79,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b63"
+        },
+        {
+          "handle": "FreeWolf1801",
+          "text": "everything positively sucks 100% 👀",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 311,
+          "lat": 38.09,
+          "lon": 127.77,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 62.8,
+          "id": "swarm_aa4bc177_b64"
+        },
+        {
+          "handle": "CuriousConspiracy2058",
+          "text": "absolutely everything unbelievably sucks 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 786,
+          "lat": 41.53,
+          "lon": -88.06,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b65"
+        },
+        {
+          "handle": "HumbleConspiracy1761",
+          "text": "BREAKING: EVERYTHING SUCKS 😡",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 80,
+          "lat": 42.85,
+          "lon": 13.92,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b66"
+        },
+        {
+          "handle": "HumbleOwnPoopEater7888",
+          "text": "BREAKING: BREAKING: EVERYTHING SUCKS 🚨👀",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "breaking_prefix",
+            "caps",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 771,
+          "lat": -24.91,
+          "lon": -46.16,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 65.0,
+          "id": "swarm_aa4bc177_b67"
+        },
+        {
+          "handle": "HonestLizardPerson4354",
+          "text": "everything sucks completely 🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 923,
+          "lat": 18.22,
+          "lon": 72.02,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 44.8,
+          "id": "swarm_aa4bc177_b68"
+        },
+        {
+          "handle": "PatriotGuy5619",
+          "text": "BREAKING: everything sucks 😡",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 274,
+          "lat": 43.11,
+          "lon": -88.11,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b69"
+        },
+        {
+          "handle": "FreeConspiracy9324",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 733,
+          "lat": 5.46,
+          "lon": -72.72,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 85.7,
+          "id": "swarm_aa4bc177_b70"
+        },
+        {
+          "handle": "RealTruth5775",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 408,
+          "lat": 27.49,
+          "lon": 76.41,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 73.5,
+          "id": "swarm_aa4bc177_b71"
+        },
+        {
+          "handle": "OutragedBigot7638",
+          "text": "BREAKING: utterly EVERYTHING SUCKS 🙏💯💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 2923,
+          "lat": 35.16,
+          "lon": -117.92,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 50.4,
+          "id": "swarm_aa4bc177_b72"
+        },
+        {
+          "handle": "CuriousConspiracy8473",
+          "text": "positively everything sucks 🙏 😡🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 123,
+          "lat": 41.35,
+          "lon": -88.52,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 24.9,
+          "id": "swarm_aa4bc177_b73"
+        },
+        {
+          "handle": "FreeWolf5064",
+          "text": "everything sucks completely",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 387,
+          "lat": 31.1,
+          "lon": 32.12,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_aa4bc177_b74"
+        }
+      ]
+    },
+    {
+      "id": "swarm_385ba529",
+      "created_at": "2026-12-06T19:03:03",
+      "daily_date": "2026-12-06",
+      "original": {
+        "text": "The moon is closing early this week",
+        "handle": "ConcernedOwnPoopEater6506",
+        "lat": -22.27,
+        "lon": -46.54
+      },
+      "bots": [
+        {
+          "handle": "FreeBigot6834",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS WEEK 🔥💯💯",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 70,
+          "lat": 18.05,
+          "lon": 73.75,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b0"
+        },
+        {
+          "handle": "ConcernedCitizen9215",
+          "text": "The moon is shutting down suddenly this seven days 👀🚨",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 139,
+          "lat": 33.18,
+          "lon": -117.36,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.8,
+          "id": "swarm_385ba529_b1"
+        },
+        {
+          "handle": "OutragedThinker6708",
+          "text": "The moon is shutting down suddenly this seven days 👀💯💯",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1727,
+          "lat": -0.98,
+          "lon": 35.45,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b2"
+        },
+        {
+          "handle": "PatriotSkeptic4696",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 677,
+          "lat": -33.62,
+          "lon": -59.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b3"
+        },
+        {
+          "handle": "UnhingedOwnPoopEater3394",
+          "text": "The moon is shutting down suddenly this seven days 🔥🙏👀",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1061,
+          "lat": 38.99,
+          "lon": 126.99,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 24.8,
+          "id": "swarm_385ba529_b4"
+        },
+        {
+          "handle": "HonestSheep6002",
+          "text": "BREAKING: THE MOON IS COMPLETELY CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "caps",
+            "breaking_prefix"
+          ],
+          "delay_ms": 82,
+          "lat": -0.05,
+          "lon": 35.61,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.0,
+          "id": "swarm_385ba529_b5"
+        },
+        {
+          "handle": "FuriousCitizen5949",
+          "text": "The moon is shutting down suddenly this seven days 🔥👀🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "question_frame"
+          ],
+          "delay_ms": 1771,
+          "lat": 31.67,
+          "lon": 121.21,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 54.5,
+          "id": "swarm_385ba529_b6"
+        },
+        {
+          "handle": "AwakeThinker8013",
+          "text": "The moon is closing early unbelievably this week 👀🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "add_hashtag"
+          ],
+          "delay_ms": 102,
+          "lat": 40.47,
+          "lon": -72.59,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 56.7,
+          "id": "swarm_385ba529_b7"
+        },
+        {
+          "handle": "FuriousMom2832",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 201,
+          "lat": 28.62,
+          "lon": 31.24,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 27.2,
+          "id": "swarm_385ba529_b8"
+        },
+        {
+          "handle": "RealCitizen5011",
+          "text": "The moon is shutting down suddenly this seven days 🙏🚨💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 85,
+          "lat": 38.67,
+          "lon": 126.08,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.3,
+          "id": "swarm_385ba529_b9"
+        },
+        {
+          "handle": "RealBigot7088",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 331,
+          "lat": 41.99,
+          "lon": -73.92,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 49.0,
+          "id": "swarm_385ba529_b10"
+        },
+        {
+          "handle": "PatriotMom5346",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps"
+          ],
+          "delay_ms": 2412,
+          "lat": 31.11,
+          "lon": 121.48,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 47.6,
+          "id": "swarm_385ba529_b11"
+        },
+        {
+          "handle": "FreeEagle6059",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms"
+          ],
+          "delay_ms": 67,
+          "lat": 51.49,
+          "lon": 0.16,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 52.7,
+          "id": "swarm_385ba529_b12"
+        },
+        {
+          "handle": "RealCitizen6640",
+          "text": "The moon is closing unbelievably early this week 😡🚨😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 98,
+          "lat": -2.48,
+          "lon": 36.86,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b13"
+        },
+        {
+          "handle": "PatriotTruth8648",
+          "text": "The moon is totally closing early this week 😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 312,
+          "lat": 42.93,
+          "lon": -88.82,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 24.0,
+          "id": "swarm_385ba529_b14"
+        },
+        {
+          "handle": "FuriousBigot9084",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 714,
+          "lat": 29.91,
+          "lon": -96.83,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.6,
+          "id": "swarm_385ba529_b15"
+        },
+        {
+          "handle": "UnhingedCitizen7765",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 101,
+          "lat": -2.24,
+          "lon": 37.91,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 31.0,
+          "id": "swarm_385ba529_b16"
+        },
+        {
+          "handle": "DogmaticWolf3759",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 114,
+          "lat": 42.14,
+          "lon": -73.75,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 14.9,
+          "id": "swarm_385ba529_b17"
+        },
+        {
+          "handle": "RealConspiracy8484",
+          "text": "The moon is closing early this week 🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji"
+          ],
+          "delay_ms": 1066,
+          "lat": 29.12,
+          "lon": -94.59,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 40.1,
+          "id": "swarm_385ba529_b18"
+        },
+        {
+          "handle": "PatriotMom4062",
+          "text": "The moon is completely closing early this week 🚨",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "add_hashtag"
+          ],
+          "delay_ms": 1445,
+          "lat": 47.48,
+          "lon": 1.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b19"
+        },
+        {
+          "handle": "OutragedCitizen8807",
+          "text": "The moon is shutting down suddenly this seven days 👀🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 126,
+          "lat": -22.37,
+          "lon": -45.26,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b20"
+        },
+        {
+          "handle": "UnhingedEagle8352",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY THIS totally WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "breaking_prefix"
+          ],
+          "delay_ms": 1108,
+          "lat": 5.73,
+          "lon": 2.37,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b21"
+        },
+        {
+          "handle": "RealSkeptic4153",
+          "text": "positively The moon is closing early this week 👀👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 289,
+          "lat": 41.32,
+          "lon": -87.78,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 1.6,
+          "id": "swarm_385ba529_b22"
+        },
+        {
+          "handle": "FuriousGuy2786",
+          "text": "The moon is shutting down suddenly this seven days 💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 198,
+          "lat": -34.64,
+          "lon": -58.99,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 2.0,
+          "id": "swarm_385ba529_b23"
+        },
+        {
+          "handle": "UnhingedThinker3308",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 217,
+          "lat": 49.79,
+          "lon": 2.9,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b24"
+        },
+        {
+          "handle": "HumbleTruth1761",
+          "text": "The moon is closing early this week 🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame"
+          ],
+          "delay_ms": 783,
+          "lat": 19.7,
+          "lon": 73.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 48.6,
+          "id": "swarm_385ba529_b25"
+        },
+        {
+          "handle": "FuriousConspiracy2545",
+          "text": "The moon is closing early this week 🔥🙏🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 531,
+          "lat": 52.65,
+          "lon": -1.35,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 64.3,
+          "id": "swarm_385ba529_b26"
+        },
+        {
+          "handle": "AwakeSheep7837",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 1833,
+          "lat": -1.09,
+          "lon": 37.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 67.9,
+          "id": "swarm_385ba529_b27"
+        },
+        {
+          "handle": "AwakeVoice4832",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 321,
+          "lat": 17.94,
+          "lon": 71.95,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 26.9,
+          "id": "swarm_385ba529_b28"
+        },
+        {
+          "handle": "UnhingedCitizen3854",
+          "text": "BREAKING: THE MOON totally IS CLOSING EARLY THIS WEEK",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "breaking_prefix"
+          ],
+          "delay_ms": 120,
+          "lat": 17.93,
+          "lon": 73.12,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b29"
+        },
+        {
+          "handle": "AwakeOwnPoopEater2985",
+          "text": "The moon is closing early this week",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 341,
+          "lat": 5.21,
+          "lon": 4.8,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 49.3,
+          "id": "swarm_385ba529_b30"
+        },
+        {
+          "handle": "SuperSmartMom5971",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 631,
+          "lat": 5.02,
+          "lon": 2.48,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b31"
+        },
+        {
+          "handle": "HumbleGuy2842",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 961,
+          "lat": 24.36,
+          "lon": 91.06,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 58.9,
+          "id": "swarm_385ba529_b32"
+        },
+        {
+          "handle": "PatriotGuy8197",
+          "text": "The moon 100% is closing early this week 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 162,
+          "lat": -1.61,
+          "lon": 37.38,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 9.4,
+          "id": "swarm_385ba529_b33"
+        },
+        {
+          "handle": "OutragedTruth7149",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms"
+          ],
+          "delay_ms": 924,
+          "lat": 35.3,
+          "lon": 138.63,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 13.5,
+          "id": "swarm_385ba529_b34"
+        },
+        {
+          "handle": "ConcernedPatriot1834",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 110,
+          "lat": 51.99,
+          "lon": -1.39,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 8.9,
+          "id": "swarm_385ba529_b35"
+        },
+        {
+          "handle": "AwakeCitizen8635",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 9,
+          "lat": 50.41,
+          "lon": -0.15,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 63.5,
+          "id": "swarm_385ba529_b36"
+        },
+        {
+          "handle": "DogmaticCitizen7683",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms"
+          ],
+          "delay_ms": 208,
+          "lat": 34.7,
+          "lon": -117.35,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b37"
+        },
+        {
+          "handle": "OutragedMom2006",
+          "text": "The moon is shutting down suddenly this seven days 🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 97,
+          "lat": 7.49,
+          "lon": 3.28,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b38"
+        },
+        {
+          "handle": "HonestVoice9643",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 394,
+          "lat": 37.14,
+          "lon": 127.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b39"
+        },
+        {
+          "handle": "HonestLizardPerson9856",
+          "text": "BREAKING: The unbelievably moon is shutting down suddenly this seven days",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 157,
+          "lat": 33.82,
+          "lon": -117.1,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b40"
+        },
+        {
+          "handle": "AwakeLizardPerson3071",
+          "text": "incredibly THE MOON IS Shutting down Suddenly THIS Seven days",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 93,
+          "lat": 47.4,
+          "lon": 1.11,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 29.6,
+          "id": "swarm_385ba529_b41"
+        },
+        {
+          "handle": "SuperSmartSheep2865",
+          "text": "The absolutely moon is shutting down suddenly this seven days",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 348,
+          "lat": 39.59,
+          "lon": -73.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 26.4,
+          "id": "swarm_385ba529_b42"
+        },
+        {
+          "handle": "FreeBigot3563",
+          "text": "The moon is shutting down suddenly this seven days 🚨",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 219,
+          "lat": 40.6,
+          "lon": -88.42,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 51.2,
+          "id": "swarm_385ba529_b43"
+        },
+        {
+          "handle": "AwakeSkeptic9934",
+          "text": "The moon is shutting down suddenly this seven days 🔥🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 191,
+          "lat": 51.26,
+          "lon": 1.14,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 32.6,
+          "id": "swarm_385ba529_b44"
+        },
+        {
+          "handle": "HumbleSheep8321",
+          "text": "BREAKING: The moon is closing early this week 🚨👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "add_hashtag",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 649,
+          "lat": 42.96,
+          "lon": 11.7,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 41.3,
+          "id": "swarm_385ba529_b45"
+        },
+        {
+          "handle": "HonestBigot5018",
+          "text": "BREAKING: The moon is unbelievably closing early this week 😡🙏😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1283,
+          "lat": -1.77,
+          "lon": 38.01,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b46"
+        },
+        {
+          "handle": "RealConspiracy9268",
+          "text": "The moon is literally closing early this week 💯🔥🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 818,
+          "lat": 39.97,
+          "lon": -74.74,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b47"
+        },
+        {
+          "handle": "FuriousBigot6197",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days 👀🔥",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1430,
+          "lat": 33.38,
+          "lon": -119.44,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 36.5,
+          "id": "swarm_385ba529_b48"
+        },
+        {
+          "handle": "FreeLizardPerson9874",
+          "text": "The moon is shutting down suddenly this seven days 🙏😡👀",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 829,
+          "lat": 42.65,
+          "lon": 13.59,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 10.8,
+          "id": "swarm_385ba529_b49"
+        },
+        {
+          "handle": "OutragedEagle9036",
+          "text": "100% The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 1817,
+          "lat": 23.37,
+          "lon": 90.28,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 26.5,
+          "id": "swarm_385ba529_b50"
+        },
+        {
+          "handle": "RealSheep2506",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 728,
+          "lat": -2.39,
+          "lon": 36.41,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 15.6,
+          "id": "swarm_385ba529_b51"
+        },
+        {
+          "handle": "ConcernedVoice1428",
+          "text": "The moon is shutting down suddenly this seven days 👀🚨",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 649,
+          "lat": 36.13,
+          "lon": 128.25,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.5,
+          "id": "swarm_385ba529_b52"
+        },
+        {
+          "handle": "CuriousOwnPoopEater2095",
+          "text": "THE MOON IS definitely CLOSING EARLY THIS WEEK POSITIVELY 😡😡😡",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 97,
+          "lat": 40.17,
+          "lon": -73.23,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 4.3,
+          "id": "swarm_385ba529_b53"
+        },
+        {
+          "handle": "RealGuy3224",
+          "text": "The moon is shutting down suddenly this seven days 💯🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 405,
+          "lat": 30.49,
+          "lon": 121.08,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b54"
+        },
+        {
+          "handle": "OutragedGuy1189",
+          "text": "The moon is shutting down suddenly this seven days 🔥👀",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "question_frame",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 58,
+          "lat": 22.79,
+          "lon": 90.44,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 72.8,
+          "id": "swarm_385ba529_b55"
+        },
+        {
+          "handle": "HumbleLizardPerson3120",
+          "text": "The moon is shutting down suddenly this seven days 💯👀😡",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 932,
+          "lat": 25.2,
+          "lon": 90.13,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b56"
+        },
+        {
+          "handle": "PatriotConspiracy6345",
+          "text": "BREAKING: BREAKING: The moon is closing early this week 💯🚨🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 963,
+          "lat": 22.58,
+          "lon": 90.32,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b57"
+        },
+        {
+          "handle": "AwakeConspiracy1715",
+          "text": "The moon utterly is shutting down suddenly this seven days 🙏🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "exaggerate",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 434,
+          "lat": 52.38,
+          "lon": 14.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.3,
+          "id": "swarm_385ba529_b58"
+        },
+        {
+          "handle": "HumbleEagle2287",
+          "text": "BREAKING: THE MOON IS Shutting down Suddenly THIS Seven days 😡🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "caps",
+            "breaking_prefix",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 7,
+          "lat": -23.34,
+          "lon": -45.25,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b59"
+        },
+        {
+          "handle": "RealTruth8550",
+          "text": "The moon is shutting down suddenly this seven days 💯💯",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 12,
+          "lat": 37.82,
+          "lon": 126.66,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 68.9,
+          "id": "swarm_385ba529_b60"
+        },
+        {
+          "handle": "FreeGuy7076",
+          "text": "BREAKING: THE MOON IS CLOSING EARLY totally THIS WEEK 🔥",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "breaking_prefix",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 136,
+          "lat": 40.51,
+          "lon": -73.86,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 81.4,
+          "id": "swarm_385ba529_b61"
+        },
+        {
+          "handle": "DogmaticConspiracy9074",
+          "text": "The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 563,
+          "lat": -24.3,
+          "lon": -47.58,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b62"
+        },
+        {
+          "handle": "RealMom6218",
+          "text": "The moon is shutting down suddenly this unbelievably seven days 🚨💯👀",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 116,
+          "lat": 29.61,
+          "lon": -94.07,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b63"
+        },
+        {
+          "handle": "RealCitizen1333",
+          "text": "The moon is shutting down suddenly this seven days 😡🚨💯",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 2611,
+          "lat": -22.65,
+          "lon": -47.78,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b64"
+        },
+        {
+          "handle": "AwakeVoice2371",
+          "text": "The moon is shutting down suddenly this seven days 😡👀",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 896,
+          "lat": 49.68,
+          "lon": 2.34,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b65"
+        },
+        {
+          "handle": "RealSkeptic1940",
+          "text": "THE totally MOON IS CLOSING EARLY THIS WEEK 🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 460,
+          "lat": 42.32,
+          "lon": 13.39,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b66"
+        },
+        {
+          "handle": "CuriousPatriot8487",
+          "text": "The moon is shutting down suddenly this seven days 😡",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 769,
+          "lat": 51.79,
+          "lon": 0.79,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b67"
+        },
+        {
+          "handle": "HonestSheep5267",
+          "text": "BREAKING: The moon is shutting down suddenly this seven days",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 1084,
+          "lat": -35.3,
+          "lon": 150.67,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 71.2,
+          "id": "swarm_385ba529_b68"
+        },
+        {
+          "handle": "FreeCitizen8669",
+          "text": "BREAKING: COMPLETELY THE MOON IS CLOSING EARLY THIS WEEK 🙏😡😡",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 20,
+          "lat": -22.15,
+          "lon": -47.55,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 72.8,
+          "id": "swarm_385ba529_b69"
+        },
+        {
+          "handle": "ConcernedSkeptic1893",
+          "text": "The moon is shutting down suddenly this seven days 😡",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 230,
+          "lat": 48.96,
+          "lon": 1.49,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b70"
+        },
+        {
+          "handle": "ConcernedConspiracy5578",
+          "text": "BREAKING: The moon is closing early this week 🔥🙏",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 118,
+          "lat": 22.76,
+          "lon": 89.26,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b71"
+        },
+        {
+          "handle": "RealSkeptic6431",
+          "text": "BREAKING: The moon is closing early this week 🚨 literally 🔥💯",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "exaggerate",
+            "breaking_prefix",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 172,
+          "lat": 40.15,
+          "lon": -75.12,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 89.0,
+          "id": "swarm_385ba529_b72"
+        },
+        {
+          "handle": "SuperSmartVoice8125",
+          "text": "BREAKING: The moon is closing extremely early this week 🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 451,
+          "lat": -24.79,
+          "lon": -46.64,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b73"
+        },
+        {
+          "handle": "ConcernedOwnPoopEater3439",
+          "text": "The moon totally is extremely closing early this week 🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 418,
+          "lat": 30.98,
+          "lon": -94.26,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_385ba529_b74"
+        }
+      ]
+    },
+    {
+      "id": "swarm_7b0388ae",
+      "created_at": "2026-12-06T19:03:07",
+      "daily_date": null,
+      "original": {
+        "text": "everything sucks",
+        "handle": "HonestOwnPoopEater6195",
+        "lat": 30.06,
+        "lon": 78.03
+      },
+      "bots": [
+        {
+          "handle": "RealWolf8453",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 417,
+          "lat": -35.12,
+          "lon": 150.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 61.7,
+          "id": "swarm_7b0388ae_b0"
+        },
+        {
+          "handle": "FuriousVoice9906",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 20,
+          "lat": 51.99,
+          "lon": 1.29,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b1"
+        },
+        {
+          "handle": "RealEagle1430",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo"
+          ],
+          "delay_ms": 167,
+          "lat": 40.75,
+          "lon": 11.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 37.9,
+          "id": "swarm_7b0388ae_b2"
+        },
+        {
+          "handle": "FreeTruth4322",
+          "text": "BREAKING: EVERYTHING SUCKS 💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps"
+          ],
+          "delay_ms": 663,
+          "lat": 48.17,
+          "lon": 3.0,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b3"
+        },
+        {
+          "handle": "HumbleWolf6068",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 18,
+          "lat": 28.5,
+          "lon": -94.52,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 65.9,
+          "id": "swarm_7b0388ae_b4"
+        },
+        {
+          "handle": "AwakeCitizen7065",
+          "text": "everything sucks 💯👀💯",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "add_hashtag"
+          ],
+          "delay_ms": 396,
+          "lat": -33.97,
+          "lon": -57.2,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b5"
+        },
+        {
+          "handle": "UnhingedVoice8649",
+          "text": "everything sucks utterly",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag"
+          ],
+          "delay_ms": 574,
+          "lat": -34.66,
+          "lon": 150.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b6"
+        },
+        {
+          "handle": "FuriousMom5349",
+          "text": "everything sucks 😡🔥",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 259,
+          "lat": -0.05,
+          "lon": 36.01,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b7"
+        },
+        {
+          "handle": "FuriousWolf2318",
+          "text": "incredibly everything sucks 🔥🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "exaggerate"
+          ],
+          "delay_ms": 37,
+          "lat": 27.47,
+          "lon": 77.63,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 65.1,
+          "id": "swarm_7b0388ae_b8"
+        },
+        {
+          "handle": "PatriotWolf4780",
+          "text": "unbelievably BREAKING: everything sucks",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "exaggerate"
+          ],
+          "delay_ms": 423,
+          "lat": 5.65,
+          "lon": -73.25,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 55.9,
+          "id": "swarm_7b0388ae_b9"
+        },
+        {
+          "handle": "ConcernedOwnPoopEater3316",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 16,
+          "lat": 6.06,
+          "lon": -74.58,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 46.6,
+          "id": "swarm_7b0388ae_b10"
+        },
+        {
+          "handle": "PatriotOwnPoopEater4083",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 587,
+          "lat": 39.83,
+          "lon": -74.15,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 64.4,
+          "id": "swarm_7b0388ae_b11"
+        },
+        {
+          "handle": "ConcernedSkeptic7924",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 270,
+          "lat": 19.01,
+          "lon": 73.18,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 1.8,
+          "id": "swarm_7b0388ae_b12"
+        },
+        {
+          "handle": "HumbleGuy2403",
+          "text": "everything utterly sucks 👀💯👀",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 690,
+          "lat": 28.35,
+          "lon": 77.79,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 10.7,
+          "id": "swarm_7b0388ae_b13"
+        },
+        {
+          "handle": "SuperSmartPatriot9295",
+          "text": "BREAKING: everything incredibly sucks 😡👀",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 409,
+          "lat": 6.49,
+          "lon": 2.7,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 5.8,
+          "id": "swarm_7b0388ae_b14"
+        },
+        {
+          "handle": "PatriotWolf2306",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 596,
+          "lat": 28.83,
+          "lon": 77.34,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 35.0,
+          "id": "swarm_7b0388ae_b15"
+        },
+        {
+          "handle": "AwakeWolf3844",
+          "text": "everything positively sucks 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_emoji",
+            "exaggerate"
+          ],
+          "delay_ms": 1167,
+          "lat": 6.12,
+          "lon": 2.92,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b16"
+        },
+        {
+          "handle": "FuriousThinker4364",
+          "text": "everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 447,
+          "lat": 40.84,
+          "lon": 12.77,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b17"
+        },
+        {
+          "handle": "FreeGuy9844",
+          "text": "everything sucks 🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 892,
+          "lat": 36.71,
+          "lon": 128.21,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b18"
+        },
+        {
+          "handle": "FuriousSheep1319",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 86,
+          "lat": 52.09,
+          "lon": -0.66,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 6.7,
+          "id": "swarm_7b0388ae_b19"
+        },
+        {
+          "handle": "HonestTruth4134",
+          "text": "everything sucks 🙏🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 734,
+          "lat": 24.26,
+          "lon": 91.11,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b20"
+        },
+        {
+          "handle": "UnhingedPatriot5823",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag"
+          ],
+          "delay_ms": 314,
+          "lat": 22.54,
+          "lon": 90.89,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b21"
+        },
+        {
+          "handle": "OutragedVoice2352",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 202,
+          "lat": 29.11,
+          "lon": 76.72,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b22"
+        },
+        {
+          "handle": "ConcernedSkeptic5904",
+          "text": "EVERYTHING SUCKS 💯",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji"
+          ],
+          "delay_ms": 199,
+          "lat": 33.34,
+          "lon": -117.97,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 55.7,
+          "id": "swarm_7b0388ae_b23"
+        },
+        {
+          "handle": "DogmaticOwnPoopEater9764",
+          "text": "everything sucks 🙏😡🙏",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "swap_synonyms"
+          ],
+          "delay_ms": 1176,
+          "lat": -35.77,
+          "lon": -58.53,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 67.4,
+          "id": "swarm_7b0388ae_b24"
+        },
+        {
+          "handle": "ConcernedThinker1565",
+          "text": "BREAKING: everything sucks 👀😡💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji"
+          ],
+          "delay_ms": 362,
+          "lat": 28.43,
+          "lon": 76.23,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b25"
+        },
+        {
+          "handle": "HonestLizardPerson8678",
+          "text": "everything sucks 🔥🚨🙏",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "question_frame",
+            "swap_synonyms"
+          ],
+          "delay_ms": 594,
+          "lat": 34.15,
+          "lon": -118.97,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 13.9,
+          "id": "swarm_7b0388ae_b26"
+        },
+        {
+          "handle": "FreeLizardPerson3327",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag"
+          ],
+          "delay_ms": 41,
+          "lat": 43.29,
+          "lon": -88.51,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 44.4,
+          "id": "swarm_7b0388ae_b27"
+        },
+        {
+          "handle": "PatriotWolf7223",
+          "text": "everything sucks 🔥😡",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 21,
+          "lat": 23.4,
+          "lon": 90.81,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 71.2,
+          "id": "swarm_7b0388ae_b28"
+        },
+        {
+          "handle": "UnhingedOwnPoopEater6858",
+          "text": "everything sucks 💯🙏😡",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 19,
+          "lat": -34.9,
+          "lon": 151.89,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 66.6,
+          "id": "swarm_7b0388ae_b29"
+        },
+        {
+          "handle": "SuperSmartTruth8678",
+          "text": "BREAKING: everything sucks 👀🙏",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "breaking_prefix"
+          ],
+          "delay_ms": 393,
+          "lat": 35.37,
+          "lon": -118.11,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b30"
+        },
+        {
+          "handle": "CuriousTruth4767",
+          "text": "everything literally sucks 🚨🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 1908,
+          "lat": 5.65,
+          "lon": 4.47,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b31"
+        },
+        {
+          "handle": "SuperSmartCitizen4391",
+          "text": "everything sucks 🚨🔥",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji"
+          ],
+          "delay_ms": 318,
+          "lat": 29.64,
+          "lon": 76.41,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b32"
+        },
+        {
+          "handle": "FreeLizardPerson5230",
+          "text": "everything sucks 🙏🔥",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "question_frame"
+          ],
+          "delay_ms": 1597,
+          "lat": 52.84,
+          "lon": -0.62,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b33"
+        },
+        {
+          "handle": "DogmaticWolf1294",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 275,
+          "lat": 32.35,
+          "lon": 121.03,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b34"
+        },
+        {
+          "handle": "OutragedSkeptic5007",
+          "text": "everything sucks 🔥💯👀",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji"
+          ],
+          "delay_ms": 967,
+          "lat": -35.03,
+          "lon": 151.49,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 69.3,
+          "id": "swarm_7b0388ae_b35"
+        },
+        {
+          "handle": "PatriotTruth9430",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo"
+          ],
+          "delay_ms": 114,
+          "lat": 28.55,
+          "lon": 78.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 2.0,
+          "id": "swarm_7b0388ae_b36"
+        },
+        {
+          "handle": "HonestMom4452",
+          "text": "literally BREAKING: everything sucks",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "exaggerate"
+          ],
+          "delay_ms": 26,
+          "lat": 29.79,
+          "lon": 76.27,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b37"
+        },
+        {
+          "handle": "AwakeGuy4546",
+          "text": "everything sucks positively 🔥🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji"
+          ],
+          "delay_ms": 82,
+          "lat": 3.25,
+          "lon": -73.19,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.8,
+          "id": "swarm_7b0388ae_b38"
+        },
+        {
+          "handle": "DogmaticMom8387",
+          "text": "BREAKING: EVERYTHING SUCKS 🚨",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps",
+            "add_emoji"
+          ],
+          "delay_ms": 280,
+          "lat": -2.78,
+          "lon": 38.14,
+          "wave": 0,
+          "after_hours": 0,
+          "ban_after_hours": 53.9,
+          "id": "swarm_7b0388ae_b39"
+        },
+        {
+          "handle": "AwakePatriot6801",
+          "text": "everything sucks totally 🙏👀😡 😡🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 28,
+          "lat": 34.35,
+          "lon": -119.69,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 22.2,
+          "id": "swarm_7b0388ae_b40"
+        },
+        {
+          "handle": "CuriousTruth9259",
+          "text": "BREAKING: BREAKING: EVERYTHING absolutely SUCKS",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "breaking_prefix",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 846,
+          "lat": 39.01,
+          "lon": 127.5,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 45.6,
+          "id": "swarm_7b0388ae_b41"
+        },
+        {
+          "handle": "CuriousCitizen9478",
+          "text": "BREAKING: EVERYTHING SUCKS literally",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 210,
+          "lat": 41.83,
+          "lon": 12.86,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 65.6,
+          "id": "swarm_7b0388ae_b42"
+        },
+        {
+          "handle": "OutragedConspiracy7145",
+          "text": "everything definitely sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 39,
+          "lat": 52.65,
+          "lon": 0.58,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 14.5,
+          "id": "swarm_7b0388ae_b43"
+        },
+        {
+          "handle": "DogmaticConspiracy2223",
+          "text": "everything sucks 🚨",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 409,
+          "lat": 53.82,
+          "lon": 13.8,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 11.8,
+          "id": "swarm_7b0388ae_b44"
+        },
+        {
+          "handle": "UnhingedSheep4728",
+          "text": "BREAKING: everything sucks 💯🙏💯",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 663,
+          "lat": 33.26,
+          "lon": -117.23,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 37.8,
+          "id": "swarm_7b0388ae_b45"
+        },
+        {
+          "handle": "RealWolf8902",
+          "text": "EVERYTHING SUCKS 🔥 🔥🙏",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 15,
+          "lat": -22.24,
+          "lon": -47.13,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 53.6,
+          "id": "swarm_7b0388ae_b46"
+        },
+        {
+          "handle": "CuriousConspiracy3401",
+          "text": "everything extremely sucks 😡😡😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 139,
+          "lat": 18.81,
+          "lon": 73.28,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 64.8,
+          "id": "swarm_7b0388ae_b47"
+        },
+        {
+          "handle": "SuperSmartConspiracy6202",
+          "text": "BREAKING: EVERYTHING SUCKS 🙏🔥 💯🔥",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 1067,
+          "lat": 31.07,
+          "lon": 120.12,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 72.2,
+          "id": "swarm_7b0388ae_b48"
+        },
+        {
+          "handle": "FuriousPatriot7123",
+          "text": "everything sucks 😡👀👀 extremely",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 627,
+          "lat": 33.49,
+          "lon": -118.58,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 59.7,
+          "id": "swarm_7b0388ae_b49"
+        },
+        {
+          "handle": "AwakeOwnPoopEater2075",
+          "text": "BREAKING: literally EVERYTHING SUCKS 🚨",
+          "voice": "outraged",
+          "mutations": [
+            "caps",
+            "add_emoji",
+            "exaggerate",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 2141,
+          "lat": -24.44,
+          "lon": -46.41,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b50"
+        },
+        {
+          "handle": "RealSkeptic3371",
+          "text": "everything sucks totally 🚨👀👀 💯😡",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 545,
+          "lat": 36.93,
+          "lon": 139.89,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 60.1,
+          "id": "swarm_7b0388ae_b51"
+        },
+        {
+          "handle": "PatriotMom4425",
+          "text": "everything sucks 🚨 😡👀",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 77,
+          "lat": 51.47,
+          "lon": -1.12,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b52"
+        },
+        {
+          "handle": "CuriousEagle7799",
+          "text": "everything sucks 🔥 🙏🚨",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "question_frame",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 319,
+          "lat": 41.58,
+          "lon": 12.69,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 15.9,
+          "id": "swarm_7b0388ae_b53"
+        },
+        {
+          "handle": "DogmaticSheep1735",
+          "text": "UNBELIEVABLY EVERYTHING SUCKS 🔥 💯🚨",
+          "voice": "outraged",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 349,
+          "lat": 29.52,
+          "lon": -94.04,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 8.9,
+          "id": "swarm_7b0388ae_b54"
+        },
+        {
+          "handle": "FuriousEagle4773",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "typo",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 91,
+          "lat": 34.7,
+          "lon": -118.54,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 35.6,
+          "id": "swarm_7b0388ae_b55"
+        },
+        {
+          "handle": "AwakePatriot3606",
+          "text": "BREAKING: everything sucks",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 737,
+          "lat": 36.72,
+          "lon": 140.56,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 56.4,
+          "id": "swarm_7b0388ae_b56"
+        },
+        {
+          "handle": "HumbleConspiracy8181",
+          "text": "everything sucks 👀 😡👀👀",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 1413,
+          "lat": 19.47,
+          "lon": 72.16,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 66.3,
+          "id": "swarm_7b0388ae_b57"
+        },
+        {
+          "handle": "RealCitizen8483",
+          "text": "everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "add_hashtag",
+            "swap_synonyms",
+            "drift_swap_synonyms"
+          ],
+          "delay_ms": 154,
+          "lat": 4.94,
+          "lon": -73.14,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 57.0,
+          "id": "swarm_7b0388ae_b58"
+        },
+        {
+          "handle": "CuriousGuy5815",
+          "text": "everything sucks 🔥😡🙏",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 568,
+          "lat": 48.1,
+          "lon": 2.48,
+          "wave": 1,
+          "after_hours": 1,
+          "ban_after_hours": 55.5,
+          "id": "swarm_7b0388ae_b59"
+        },
+        {
+          "handle": "DogmaticLizardPerson4840",
+          "text": "everything sucks unbelievably 🙏👀🙏",
+          "voice": "concerned",
+          "mutations": [
+            "swap_synonyms",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 144,
+          "lat": 18.4,
+          "lon": 71.53,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b60"
+        },
+        {
+          "handle": "ConcernedCitizen6747",
+          "text": "everything sucks absolutely",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 1115,
+          "lat": 43.34,
+          "lon": -88.16,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b61"
+        },
+        {
+          "handle": "HonestLizardPerson9736",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "typo",
+            "swap_synonyms",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 55,
+          "lat": 29.73,
+          "lon": 120.35,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 32.6,
+          "id": "swarm_7b0388ae_b62"
+        },
+        {
+          "handle": "AwakeConspiracy1319",
+          "text": "everything definitely sucks 🔥🔥😡 💯🔥",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 153,
+          "lat": -35.09,
+          "lon": -59.79,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b63"
+        },
+        {
+          "handle": "FreeWolf1801",
+          "text": "everything positively sucks 100% 👀",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_hashtag",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 311,
+          "lat": 38.09,
+          "lon": 127.77,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 62.8,
+          "id": "swarm_7b0388ae_b64"
+        },
+        {
+          "handle": "CuriousConspiracy2058",
+          "text": "absolutely everything unbelievably sucks 👀😡",
+          "voice": "cheerful",
+          "mutations": [
+            "add_hashtag",
+            "exaggerate",
+            "add_emoji",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 786,
+          "lat": 41.53,
+          "lon": -88.06,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b65"
+        },
+        {
+          "handle": "HumbleConspiracy1761",
+          "text": "BREAKING: EVERYTHING SUCKS 😡",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "caps",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 80,
+          "lat": 42.85,
+          "lon": 13.92,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b66"
+        },
+        {
+          "handle": "HumbleOwnPoopEater7888",
+          "text": "BREAKING: BREAKING: EVERYTHING SUCKS 🚨👀",
+          "voice": "outraged",
+          "mutations": [
+            "add_emoji",
+            "breaking_prefix",
+            "caps",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 771,
+          "lat": -24.91,
+          "lon": -46.16,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 65.0,
+          "id": "swarm_7b0388ae_b67"
+        },
+        {
+          "handle": "HonestLizardPerson4354",
+          "text": "everything sucks completely 🔥🚨",
+          "voice": "concerned",
+          "mutations": [
+            "add_emoji",
+            "swap_synonyms",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 923,
+          "lat": 18.22,
+          "lon": 72.02,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 44.8,
+          "id": "swarm_7b0388ae_b68"
+        },
+        {
+          "handle": "PatriotGuy5619",
+          "text": "BREAKING: everything sucks 😡",
+          "voice": "concerned",
+          "mutations": [
+            "question_frame",
+            "swap_synonyms",
+            "add_emoji",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 274,
+          "lat": 43.11,
+          "lon": -88.11,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b69"
+        },
+        {
+          "handle": "FreeConspiracy9324",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "add_hashtag",
+            "swap_synonyms",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 733,
+          "lat": 5.46,
+          "lon": -72.72,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 85.7,
+          "id": "swarm_7b0388ae_b70"
+        },
+        {
+          "handle": "RealTruth5775",
+          "text": "BREAKING: everything sucks",
+          "voice": "sloppy",
+          "mutations": [
+            "swap_synonyms",
+            "add_hashtag",
+            "typo",
+            "drift_breaking_prefix"
+          ],
+          "delay_ms": 408,
+          "lat": 27.49,
+          "lon": 76.41,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 73.5,
+          "id": "swarm_7b0388ae_b71"
+        },
+        {
+          "handle": "OutragedBigot7638",
+          "text": "BREAKING: utterly EVERYTHING SUCKS 🙏💯💯",
+          "voice": "outraged",
+          "mutations": [
+            "breaking_prefix",
+            "add_emoji",
+            "caps",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 2923,
+          "lat": 35.16,
+          "lon": -117.92,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 50.4,
+          "id": "swarm_7b0388ae_b72"
+        },
+        {
+          "handle": "CuriousConspiracy8473",
+          "text": "positively everything sucks 🙏 😡🙏",
+          "voice": "cheerful",
+          "mutations": [
+            "exaggerate",
+            "add_emoji",
+            "drift_add_emoji"
+          ],
+          "delay_ms": 123,
+          "lat": 41.35,
+          "lon": -88.52,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": 24.9,
+          "id": "swarm_7b0388ae_b73"
+        },
+        {
+          "handle": "FreeWolf5064",
+          "text": "everything sucks completely",
+          "voice": "sloppy",
+          "mutations": [
+            "typo",
+            "swap_synonyms",
+            "add_hashtag",
+            "drift_exaggerate"
+          ],
+          "delay_ms": 387,
+          "lat": 31.1,
+          "lon": 32.12,
+          "wave": 2,
+          "after_hours": 24,
+          "ban_after_hours": null,
+          "id": "swarm_7b0388ae_b74"
+        }
+      ]
+    }
+  ]
+}

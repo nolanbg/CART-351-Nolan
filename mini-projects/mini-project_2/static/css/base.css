@@ -1,0 +1,61 @@
+/* Two themes via CSS variables: swap the class on <body> to switch. */
+.theme-alarm {
+  --bg: #0a0a0a;  --panel: #151515;  --text: #f2f2f2;
+  --accent: #e10600;  --accent-text: #fff;
+  --head-font: 'Anton', 'Impact', sans-serif;
+  --body-font: 'Oswald', 'Arial Narrow', sans-serif;
+  --head-transform: uppercase;
+}
+
+body { margin: 0; background: var(--bg); color: var(--text);
+       font-family: var(--body-font); }
+
+/* Top alert bar */
+#breaking { background: var(--accent); color: var(--accent-text);
+            padding: 4px 12px; font-weight: 700; letter-spacing: 2px;
+            display: flex; justify-content: space-between; }
+.blink { animation: blink 1s steps(2, start) infinite; }
+@keyframes blink { to { visibility: hidden; } }
+
+/* Masthead */
+#masthead { text-align: center; padding: 10px 0 6px;
+            border-bottom: 4px double var(--text); }
+#masthead h1 { margin: 0; font-family: var(--head-font);
+               font-size: clamp(2rem, 6vw, 4.5rem);
+               text-transform: var(--head-transform); letter-spacing: 2px; }
+.tagline { margin: 2px 0 0; font-size: .8rem; letter-spacing: 4px;
+           color: var(--accent); font-weight: 700; }
+
+/* Scrolling ticker */
+#ticker { overflow: hidden; white-space: nowrap; background: var(--text);
+          color: var(--bg); font-weight: 700; padding: 4px 0; }
+.ticker-track { display: inline-block; animation: scroll 30s linear infinite; }
+.ticker-track span { margin-right: 3rem; }
+@keyframes scroll { from { transform: translateX(0); }
+                    to   { transform: translateX(-50%); } }
+
+/* Controls */
+#ui { display: flex; gap: 8px; align-items: center; padding: 8px 12px;
+      background: var(--panel); border-bottom: 2px solid var(--text); }
+#claim { flex: 1; max-width: 520px; padding: 8px; font: inherit;
+         border: 2px solid var(--text); background: var(--bg); color: var(--text); }
+button { font: inherit; font-weight: 700; padding: 8px 12px; cursor: pointer;
+         border: 2px solid var(--text); background: var(--panel); color: var(--text); }
+#send { background: var(--accent); color: var(--accent-text);
+        border-color: var(--accent); text-transform: uppercase; }
+
+#tooltip { position: absolute; display: none; max-width: 300px; padding: 6px 8px;
+           background: var(--panel); color: var(--text); border: 2px solid var(--accent);
+           pointer-events: none; font-size: 12px; z-index: 10; }
+footer { text-align: center; font-size: .7rem; padding: 4px; opacity: .6; }
+#daily { padding: 4px 12px; font-weight: 700; background: var(--accent); color: var(--accent-text); }
+#toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px);
+         background: var(--text); color: var(--bg); padding: 10px 16px; border: 2px solid var(--accent);
+         opacity: 0; transition: opacity .3s, transform .3s; pointer-events: none;
+         z-index: 20; max-width: 80vw; }
+#toast.show { opacity: 1; transform: translateX(-50%); }
+
+#filters { display: flex; gap: 8px; padding: 6px 12px; background: var(--panel);
+           border-bottom: 2px solid var(--text); }
+select, #q-filter { font: inherit; padding: 8px; border: 2px solid var(--text);
+                    background: var(--bg); color: var(--text); }
